@@ -8,7 +8,7 @@
       "provider": "🔥BurntLabs🔥"
     },
     {
-      "address": "https://xion-testnet-rpc.polkachu.com",
+      "address": "https://verona-testnet-rpc.polkachu.com",
       "provider": "Polkachu"
     },
     {
@@ -20,10 +20,6 @@
     {
       "address": "https://api.xion-testnet-2.burnt.com",
       "provider": "🔥BurntLabs🔥"
-    },
-    {
-      "address": "https://xion-testnet-api.polkachu.com",
-      "provider": "Polkachu"
     },
     {
       "address": "https://burnt-testnet-api.itrocket.net",

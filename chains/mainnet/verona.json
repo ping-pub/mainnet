@@ -12,7 +12,7 @@
       "provider": "Imperator.co"
     },
     {
-      "address": "https://xion-rpc.polkachu.com",
+      "address": "https://verona-rpc.polkachu.com",
       "provider": "Polkachu"
     }
   ],
@@ -26,7 +26,7 @@
       "provider": "Imperator.co"
     },
     {
-      "address": "https://xion-api.polkachu.com",
+      "address": "https://verona-api.polkachu.com",
       "provider": "Polkachu"
     }
   ],
